@@ -1,0 +1,6 @@
+{
+  "name": "Lattice Data Workbench",
+  "description": "An interactive multi-view data visualization dashboard for exploring CSV, JSON, and tabular datasets across charts, matrices, and summary statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
